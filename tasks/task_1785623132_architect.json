@@ -1,0 +1,20 @@
+{
+  "id": "task_1785623132_architect",
+  "title": "Design System Architecture",
+  "description": "Design complete system architecture for FocusFeed including account controller, content strategy, intensity management, and ban mitigation",
+  "agent": "architect",
+  "status": "pending",
+  "created_at": "2026-08-01T22:25:32.402882",
+  "updated_at": "2026-08-01T22:25:32.402885",
+  "context": {
+    "components": [
+      "API layer",
+      "Browser automation",
+      "Rate limiting",
+      "Dashboard"
+    ]
+  },
+  "result": null,
+  "parent_task": null,
+  "subtasks": []
+}

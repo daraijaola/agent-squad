@@ -1,0 +1,17 @@
+{
+  "id": "task_1785621033_craftsman",
+  "title": "Review authentication code",
+  "description": "Check authentication middleware for code quality and best practices",
+  "agent": "craftsman",
+  "status": "pending",
+  "created_at": "2026-08-01T21:50:33.373458",
+  "updated_at": "2026-08-01T21:50:33.373461",
+  "context": {
+    "files": [
+      "/src/auth/middleware.py"
+    ]
+  },
+  "result": null,
+  "parent_task": null,
+  "subtasks": []
+}

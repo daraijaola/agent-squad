@@ -1,0 +1,15 @@
+{
+  "id": "task_1785623132_researcher",
+  "title": "Research X Algorithm & API",
+  "description": "Deep research into how X recommendation algorithm works, official API capabilities, rate limits, and automation detection mechanisms",
+  "agent": "researcher",
+  "status": "pending",
+  "created_at": "2026-08-01T22:25:32.402462",
+  "updated_at": "2026-08-01T22:25:32.402465",
+  "context": {
+    "focus": "X API v2, algorithm reverse engineering, automation detection"
+  },
+  "result": null,
+  "parent_task": null,
+  "subtasks": []
+}

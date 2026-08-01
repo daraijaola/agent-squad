@@ -1,0 +1,21 @@
+{
+  "id": "proj_1785623132_focusfeed",
+  "name": "FocusFeed",
+  "description": "AI-powered social media algorithm hacker that transforms X feeds into learning engines",
+  "created_at": "2026-08-01T22:25:32.401529",
+  "updated_at": "2026-08-01T22:25:32.404993",
+  "tasks": [
+    "task_1785623132_researcher",
+    "task_1785623132_architect",
+    "task_1785623132_security",
+    "task_1785623132_craftsman"
+  ],
+  "agents_involved": [
+    "researcher",
+    "architect",
+    "security",
+    "craftsman"
+  ],
+  "state": {},
+  "files": []
+}

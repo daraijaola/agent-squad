@@ -1,0 +1,19 @@
+{
+  "id": "task_1785621033_architect",
+  "title": "Review API architecture for security",
+  "description": "Analyze current API structure, identify security concerns in the architecture",
+  "agent": "architect",
+  "status": "pending",
+  "created_at": "2026-08-01T21:50:33.371944",
+  "updated_at": "2026-08-01T21:50:33.371946",
+  "context": {
+    "focus_areas": [
+      "authentication",
+      "authorization",
+      "data_flow"
+    ]
+  },
+  "result": null,
+  "parent_task": null,
+  "subtasks": []
+}

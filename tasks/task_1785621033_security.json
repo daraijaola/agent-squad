@@ -1,0 +1,18 @@
+{
+  "id": "task_1785621033_security",
+  "title": "Full security audit",
+  "description": "Perform comprehensive security assessment including OWASP Top 10",
+  "agent": "security",
+  "status": "pending",
+  "created_at": "2026-08-01T21:50:33.372335",
+  "updated_at": "2026-08-01T21:50:33.372338",
+  "context": {
+    "scope": "all_endpoints",
+    "compliance_requirements": [
+      "SOC2"
+    ]
+  },
+  "result": null,
+  "parent_task": null,
+  "subtasks": []
+}
